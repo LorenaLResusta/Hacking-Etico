@@ -1,0 +1,52 @@
+# Sitio Hugo de los apuntes de Hacking ético (5025)
+# En GitHub Pages la Action sobrescribe baseURL con la URL real del sitio.
+baseURL = "https://lorenalresusta.github.io/Hacking-Etico/"
+locale = "es-es"
+title = "Hacking ético"
+theme = "hugo-book"
+copyright = "Apuntes de Hacking ético (5025) · Curso 2026/27"
+
+defaultContentLanguage = "es"
+
+[languages]
+  [languages.es]
+    label = "Castellano"
+    weight = 1
+    contentDir = "content.es"
+
+[params]
+  BookSection = '/'
+  BookToC = true
+  BookSearch = true
+  BookTheme = 'auto'
+  BookComments = false
+  BookPortableLinks = 'warning'
+  BookDateFormat = '02/01/2006'
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = true
+  [markup.highlight]
+    style = "github"
+    noClasses = true
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 3
+
+[menu]
+  [[menu.after]]
+    name = "OWASP Web Security Testing Guide"
+    url = "https://owasp.org/www-project-web-security-testing-guide/"
+    weight = 10
+  [[menu.after]]
+    name = "MITRE ATT&CK"
+    url = "https://attack.mitre.org/"
+    weight = 20
+  [[menu.after]]
+    name = "INCIBE-CERT · Avisos"
+    url = "https://www.incibe.es/incibe-cert/alerta-temprana/avisos"
+    weight = 30
+  [[menu.after]]
+    name = "NVD · Vulnerabilidades (CVE)"
+    url = "https://nvd.nist.gov/"
+    weight = 40

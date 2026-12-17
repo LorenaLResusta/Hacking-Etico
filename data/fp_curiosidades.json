@@ -1,0 +1,100 @@
+{
+ "paginas": {
+  "ud01-fundamentos/ud01-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "«Hacker» nació en un club de maquetas de tren",
+    "texto": "La palabra, en su sentido original de resolver un problema de forma ingeniosa, se popularizó en los años 60 en el Tech Model Railroad Club del MIT, cuyos miembros «hackeaban» los relés del circuito de trenes antes de pasarse a los primeros ordenadores.",
+    "fuente": "Wikipedia · Tech Model Railroad Club",
+    "url": "https://en.wikipedia.org/wiki/Tech_Model_Railroad_Club"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "El joven que frenó WannaCry y acabó detenido",
+    "texto": "En mayo de 2017 el investigador Marcus Hutchins paró el ransomware WannaCry registrando por 10 dólares el dominio «interruptor» que el gusano consultaba. Meses después fue detenido en EE. UU. por un malware que había escrito años antes. El mismo conocimiento salva y condena: lo que marca la diferencia es el permiso y la intención.",
+    "fuente": "BBC News · Marcus Hutchins, the WannaCry hero",
+    "url": "https://www.bbc.com/news/technology-49397626"
+   }
+  ],
+  "ud02-reconocimiento/ud02-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "Un buscador solo para dispositivos conectados",
+    "texto": "John Matherly lanzó Shodan en 2009: en vez de páginas web, indexa los servicios que responden en Internet (cámaras, routers, SCADA). Permite ver, sin tocar nada, qué expone una organización, y por eso se le ha llamado «el buscador más aterrador de Internet».",
+    "fuente": "Wikipedia · Shodan (website)",
+    "url": "https://en.wikipedia.org/wiki/Shodan_(website)"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Una app de deporte reveló bases militares secretas",
+    "texto": "En 2018 el mapa de calor público de Strava, hecho con los recorridos de sus usuarios, dibujó las rondas de soldados en bases militares no reconocidas de zonas en conflicto. Nadie «atacó» nada: toda la información era pública. Es la mejor lección de hasta dónde llega el reconocimiento pasivo.",
+    "fuente": "The Guardian · Strava heatmap reveals secret US army bases",
+    "url": "https://www.theguardian.com/world/2018/jan/28/fitness-tracking-app-gives-away-location-of-secret-us-army-bases"
+   }
+  ],
+  "ud03-explotacion/ud03-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "Metasploit empezó como el proyecto de una sola persona",
+    "texto": "H. D. Moore creó Metasploit en 2003 para reunir exploits en una herramienta común; en 2009 lo adquirió Rapid7. Hoy es el marco de explotación más usado, tanto por atacantes como por los equipos que prueban sus propias defensas.",
+    "fuente": "Wikipedia · Metasploit",
+    "url": "https://en.wikipedia.org/wiki/Metasploit"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "El servidor FTP que vino con puerta trasera de fábrica",
+    "texto": "En 2011 alguien alteró el código fuente del servidor vsftpd 2.3.4 en su web oficial: si el usuario de acceso contenía una carita «:)», se abría una consola en el puerto 6200. Es el ejemplo clásico de ataque a la cadena de suministro, y la vulnerabilidad que se practica en el laboratorio.",
+    "fuente": "Wikipedia · vsftpd (puerta trasera de 2011)",
+    "url": "https://en.wikipedia.org/wiki/Vsftpd"
+   }
+  ],
+  "ud04-postexplotacion/ud04-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "La lista de contraseñas más usada salió de una brecha real",
+    "texto": "El fichero «rockyou.txt» que viene en Kali son los millones de contraseñas que quedaron al descubierto cuando en 2009 se filtró, en texto plano, la base de datos de la empresa RockYou. Desde entonces es el diccionario de referencia para auditar contraseñas.",
+    "fuente": "Wikipedia · RockYou",
+    "url": "https://en.wikipedia.org/wiki/RockYou"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "LinkedIn guardó millones de contraseñas sin sal",
+    "texto": "En 2012 se filtraron los hashes de contraseñas de LinkedIn, guardados con SHA-1 y sin sal. Al no haber sal, bastó compararlos con tablas precalculadas para recuperar millones en poco tiempo. Es la demostración perfecta de por qué la sal y una función lenta no son opcionales.",
+    "fuente": "Wikipedia · 2012 LinkedIn hack",
+    "url": "https://en.wikipedia.org/wiki/2012_LinkedIn_hack"
+   }
+  ],
+  "ud05-web/ud05-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "La inyección SQL se documentó en una revista underground",
+    "texto": "El primer artículo que explicó la inyección SQL lo firmó Jeff Forristal («rain.forest.puppy») en la revista Phrack en 1998. Más de 25 años después sigue en lo más alto de OWASP: el fallo se conoce desde hace décadas, pero se repite en cada proyecto que no lo tiene en cuenta.",
+    "fuente": "Wikipedia · SQL injection (historia)",
+    "url": "https://en.wikipedia.org/wiki/SQL_injection"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Una comilla y una multa de 400 000 libras",
+    "texto": "En 2015 un ataque de inyección SQL contra TalkTalk expuso datos de unos 157 000 clientes. La autoridad británica de protección de datos impuso a la empresa una multa de 400 000 libras por no haber protegido una web con una vulnerabilidad conocida y corregible.",
+    "fuente": "ICO · TalkTalk cyber attack fine (2016)",
+    "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2016/10/talktalk-gets-record-400-000-fine-for-failing-to-prevent-october-2015-attack/"
+   }
+  ],
+  "ud06-inalambricas/ud06-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "WEP se rompió a los dos años de nacer",
+    "texto": "En 2001, Fluhrer, Mantin y Shamir publicaron un ataque que recupera la clave WEP capturando suficiente tráfico, porque su vector de inicialización se repite. Por eso WEP está muerto desde hace más de veinte años, aunque todavía aparezca en algún router olvidado.",
+    "fuente": "Wikipedia · Wired Equivalent Privacy",
+    "url": "https://en.wikipedia.org/wiki/Wired_Equivalent_Privacy"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "El mayor robo de tarjetas de su época entró por el Wi-Fi",
+    "texto": "El robo de datos de TJX (la matriz de tiendas como TK Maxx), descubierto en 2007, comprometió unos 45 millones de tarjetas. Los atacantes entraron aprovechando el cifrado WEP, ya débil, de la red inalámbrica de una tienda. Fue durante años la mayor brecha conocida.",
+    "fuente": "Wikipedia · TJX Companies (brecha de seguridad)",
+    "url": "https://en.wikipedia.org/wiki/TJX_Companies"
+   }
+  ]
+ }
+}
