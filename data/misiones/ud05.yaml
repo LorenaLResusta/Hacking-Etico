@@ -1,0 +1,51 @@
+quiz:
+- q: "¿Qué código HTTP indica que has iniciado sesión, pero no tienes permiso?"
+  o: ["403", "200", "404", "500"]
+  e: "401 significa que falta identificarse."
+  ref: "1-cómo-conversan-navegador-y-servidor"
+- q: "¿Qué evita el atributo `SameSite` de una cookie?"
+  o: ["Que se envíe desde otras webs, y así dificulta el CSRF", "Que caduque", "Que se lea por la red", "Que la vea JavaScript"]
+  e: "De la red protege `Secure` y de JavaScript, `HttpOnly`."
+  ref: "2-autenticación-y-sesiones"
+- q: "Tras iniciar sesión, el identificador de sesión no cambia. ¿Qué riesgo hay?"
+  o: ["Fijación de sesión", "Inyección SQL", "Ninguno", "Denegación de servicio"]
+  e: "Hay que generar uno nuevo al identificarse."
+  ref: "2-autenticación-y-sesiones"
+- q: "¿Qué encuentra a menudo una herramienta como `ffuf`?"
+  o: ["Rutas y ficheros que no están enlazados", "Contraseñas de la Wi-Fi", "El correo del personal", "El hardware"]
+  e: "Una copia `backup.zip` olvidada es un hallazgo clásico."
+  ref: "3-inventario-del-servicio-web"
+- q: "Un comentario muestra `<script>` ejecutado a cada visitante. ¿Qué es?"
+  o: ["XSS almacenado", "XSS reflejado", "CSRF", "Inyección SQL"]
+  e: "Se guarda en el servidor y afecta a todo el que visita la página."
+  ref: "5-owasp-top-10-edición-2025"
+- q: "¿Qué riesgo ocupa el primer puesto del OWASP Top 10 de 2025?"
+  o: ["El control de acceso roto", "La inyección", "El phishing", "El spam"]
+  e: "También era el primero en la edición de 2021."
+  ref: "5-owasp-top-10-edición-2025"
+- q: "El servidor valida el precio que envía el navegador. ¿Qué pasa si lo cambias con el proxy?"
+  o: ["Puedes comprar por un céntimo", "Nada, el navegador lo impide", "Se bloquea la cuenta", "El proxy lo corrige"]
+  e: "Lo que viene del cliente nunca es de fiar. El precio se lee en el servidor."
+  ref: "6-pruebas-manuales-frente-a-herramientas"
+parejas:
+- ["`HttpOnly`", "JavaScript no puede leer la cookie"]
+- ["`Secure`", "La cookie solo viaja por HTTPS"]
+- ["IDOR", "Ver datos ajenos cambiando un identificador"]
+- ["SSRF", "El servidor hace peticiones por ti"]
+- ["CSP", "Limita qué scripts se ejecutan"]
+- ["Selenium", "Maneja un navegador con código"]
+caza:
+  titulo: "Ficha de un pedido en Python con tres fallos"
+  lineas:
+  - ["@app.get(\"/pedido/<num>\")"]
+  - ["@login_required"]
+  - ["def pedido(num):"]
+  - ["    con = conecta()"]
+  - ["    fila = con.execute("]
+  - ["        \"SELECT * FROM pedido WHERE id = \" + str(num)).fetchone()", "Es una inyección SQL. Hay que usar parámetros: execute(\"... WHERE id = ?\", (num,))."]
+  - ["    if fila is None:"]
+  - ["        abort(404)"]
+  - ["    return render_template(\"pedido.html\", p=fila)", "Falta comprobar que el pedido es de quien lo pide. Cambiando el número se ven los ajenos."]
+  - ["@app.errorhandler(500)"]
+  - ["def error(e):"]
+  - ["    return str(e), 500", "Enseña detalles internos. Se guarda en el registro y se muestra un mensaje genérico."]

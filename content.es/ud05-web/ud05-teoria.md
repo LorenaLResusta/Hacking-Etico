@@ -70,6 +70,9 @@ Un **proxy de interceptación** se pone entre el navegador y el servidor y deja 
 
 Flujo: configuras el navegador para pasar por el proxy (FoxyProxy), instalas su certificado para ver HTTPS, navegas la aplicación con uso normal (el proxy va construyendo el mapa), y después repites y modificas peticiones concretas para probar.
 
+> [!TIP]
+> **Mira una petición normal antes de cambiar nada.** Cuando sabes cómo es lo correcto, lo raro salta a la vista.
+
 ## 5. OWASP Top 10 (edición 2025)
 
 La [lista 2025](https://owasp.org/Top10/) ordena los riesgos más críticos de las aplicaciones web:
@@ -133,7 +136,8 @@ El RD cita la **automatización de conexiones a servidores web** (ejemplo: Selen
 
 Es también la base de las pruebas automáticas de los desarrolladores, así que conecta con [Integración continua](https://lorenalresusta.github.io/Integracion-Continua/) y con la puesta en producción segura.
 
----
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud05-web/ud05-juego/): quiz, parejas y caza de errores.
 
 ## Para saber más
 

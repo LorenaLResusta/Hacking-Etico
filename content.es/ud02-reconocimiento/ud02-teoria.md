@@ -80,6 +80,9 @@ sudo nmap -sS -sV -O -p- --min-rate 1000 192.168.56.43 -oA escaneos/web
 
 `-oA` guarda el resultado en tres formatos (normal, XML y *grepable*): la evidencia de la auditoría.
 
+> [!TIP]
+> **De menos a más ruido.** Primero qué equipos hay, después los puertos comunes y al final todos los puertos de los que interesan. Ahorras tiempo y se entiende mejor el resultado.
+
 ## 4. Enumeración
 
 Enumerar es sacar de cada servicio todo lo que entrega **sin credenciales** o con las del alcance:
@@ -126,7 +129,8 @@ El inventario es el mapa de la auditoría: todo lo que se haga después parte de
 
 Si el laboratorio tiene `soc`, cada escaneo de las prácticas debería aparecer en Wazuh. Si no aparece, eso también es un hallazgo.
 
----
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud02-reconocimiento/ud02-juego/): quiz, parejas y caza de errores.
 
 ## Para saber más
 

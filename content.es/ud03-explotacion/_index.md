@@ -13,5 +13,6 @@ Con el inventario hecho, toca **demostrar** que las vulnerabilidades son reales.
 |---|---|
 | [Teoría](/ud03-explotacion/ud03-teoria/) | Captura y análisis de tráfico, protocolos en claro, intermediario (ARP, DNS, DHCP), manipulación e inyección, defensa, explotación y Metasploit, ingeniería social, escalada de privilegios (7 h) |
 | [Prácticas](/ud03-explotacion/ud03-practicas/) | Lo que viaja en claro, intermediario y su detección, explotar un servicio de `meta`, escalada en `meta`, hallazgos de red de MiTienda (15 h) |
+| [Juego](/ud03-explotacion/ud03-juego/) | Quiz, parejas y caza de errores para ganar la medalla |
 
 **Duración:** 22 horas (7 h de teoría y 15 h de prácticas).

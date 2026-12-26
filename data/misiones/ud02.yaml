@@ -1,0 +1,48 @@
+quiz:
+- q: "¿Qué consigues consultando el DNS público de un dominio?"
+  o: ["Subdominios, servidores de correo y direcciones IP", "Las contraseñas", "El código fuente", "Las nóminas"]
+  e: "Es información pública, y por eso es reconocimiento pasivo."
+  ref: "1-reconocimiento-pasivo"
+- q: "¿Qué hace `nmap -sn 10.10.0.0/24`?"
+  o: ["Busca equipos encendidos, sin escanear puertos", "Escanea todos los puertos", "Explota los equipos", "Apaga la red"]
+  e: "El siguiente paso es escanear solo los que han respondido."
+  ref: "2-reconocimiento-activo-descubrir-equipos"
+- q: "En un escaneo SYN, el puerto responde con SYN-ACK. ¿Qué significa?"
+  o: ["Está abierto", "Está cerrado", "No existe", "Está cifrado"]
+  e: "Un puerto cerrado responde con RST."
+  ref: "3-escaneo-de-puertos"
+- q: "¿Qué opción de Nmap detecta la versión de los servicios?"
+  o: ["`-sV`", "`-sn`", "`-p-`", "`-T1`"]
+  e: "`-p-` escanea los 65.535 puertos TCP."
+  ref: "3-escaneo-de-puertos"
+- q: "¿Qué buscas al enumerar SMB?"
+  o: ["Recursos compartidos, usuarios y permisos", "Direcciones MAC", "La marca del monitor", "Los correos enviados"]
+  e: "Una carpeta compartida sin contraseña es un hallazgo habitual."
+  ref: "4-enumeración"
+- q: "Tienes la versión exacta de un servicio. ¿Qué paso sigue?"
+  o: ["Buscar vulnerabilidades conocidas y comprobar si aplican", "Lanzar todos los exploits", "Escribir el informe", "Reiniciarlo"]
+  e: "Una versión antigua puede tener el parche aplicado por la distribución."
+  ref: "5-de-la-versión-a-la-vulnerabilidad"
+- q: "¿Cómo ve el equipo defensor un escaneo rápido?"
+  o: ["Muchas conexiones a puertos distintos desde una misma IP", "No lo ve nunca", "Como una copia de seguridad", "Como un correo"]
+  e: "Cuanto más rápido escaneas, más se nota."
+  ref: "7-la-huella-en-el-defensor"
+parejas:
+- ["Banner", "Texto con el que se presenta un servicio"]
+- ["`whois`", "Datos de registro de un dominio"]
+- ["crt.sh", "Certificados emitidos para un dominio"]
+- ["Puerto 445", "SMB"]
+- ["Puerto 53", "DNS"]
+- ["`filtered`", "Un cortafuegos no deja saberlo"]
+caza:
+  titulo: "Notas de reconocimiento con tres errores"
+  lineas:
+  - ["Alcance autorizado: 10.10.0.0/24"]
+  - ["$ nmap -sn 10.10.0.0/24   -> 6 equipos activos"]
+  - ["$ nmap -sV -p- 10.10.0.12 -> 22, 80 y 445 abiertos"]
+  - ["$ nmap -sV 10.20.0.0/24   -> por curiosidad", "Esa red está fuera del alcance."]
+  - ["Puerto 80: Apache 2.4.58, comprobar CVE"]
+  - ["No se escanea UDP porque nunca hay nada", "DNS, SNMP o TFTP usan UDP. Se escanean al menos los puertos más comunes."]
+  - ["Puerto 445: listar recursos compartidos con usuario anónimo"]
+  - ["Resultado de Nmap guardado con -oA y fecha"]
+  - ["Conclusión: la versión es antigua, así que es vulnerable", "Hay que verificarlo. La distribución puede haber aplicado el parche sin cambiar la versión."]

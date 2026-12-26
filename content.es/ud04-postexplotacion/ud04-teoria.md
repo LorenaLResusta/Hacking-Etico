@@ -64,6 +64,9 @@ Contra un **formulario web** la velocidad la limita la red y el servidor (decena
 - **hashcat**: usa la GPU, el más rápido para fuerza bruta.
 - **Hydra**: prueba credenciales **en vivo** contra servicios (SSH, HTTP, FTP). En el laboratorio y con límites.
 
+> [!TIP]
+> **Prueba con tu propia clave.** Crea en el laboratorio un usuario con una contraseña corta y otro con cuatro palabras. Compara cuánto tarda cada una en caer.
+
 ## 4. Pivotaje
 
 Tras comprometer una máquina de la zona expuesta, el atacante la usa como **trampolín** para llegar a redes internas que no veía desde fuera.
@@ -102,7 +105,8 @@ Para no depender del fallo inicial, el atacante deja formas de volver:
 > [!CAUTION]
 > En un pentest la persistencia se **demuestra y se retira**: se documenta que sería posible, se deja la mínima prueba acordada y se elimina antes de cerrar. Dejar una puerta trasera «olvidada» es, además de poco profesional, un riesgo que el cliente no aceptó.
 
----
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud04-postexplotacion/ud04-juego/): quiz, parejas y caza de errores.
 
 ## Para saber más
 

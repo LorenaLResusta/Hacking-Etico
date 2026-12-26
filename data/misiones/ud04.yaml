@@ -1,0 +1,49 @@
+quiz:
+- q: "¿Por qué se usa un algoritmo lento, como Argon2, para las contraseñas?"
+  o: ["Porque hace muy caro probar millones", "Porque ocupa menos", "Porque se puede descifrar", "Porque es más antiguo"]
+  e: "A una persona le da igual esperar 200 ms. A quien ataca, no."
+  ref: "2-cómo-se-guardan-las-contraseñas"
+- q: "Se prueba una sola contraseña común en cientos de cuentas. ¿Cómo se llama?"
+  o: ["Password spraying", "Fuerza bruta", "Tabla arcoíris", "Phishing"]
+  e: "Evita el bloqueo, porque cada cuenta recibe pocos intentos."
+  ref: "3-ataques-contra-contraseñas"
+- q: "¿Qué es el relleno de credenciales?"
+  o: ["Probar claves filtradas de otros sitios", "Adivinar al azar", "Cifrar claves", "Pedirlas por teléfono"]
+  e: "Funciona porque mucha gente repite la contraseña."
+  ref: "3-ataques-contra-contraseñas"
+- q: "¿Qué medida frena casi todos esos ataques?"
+  o: ["El segundo factor", "Cambiar la clave cada semana", "Prohibir los símbolos", "Ocultar el usuario"]
+  e: "Aunque la clave se filtre, falta el otro factor."
+  ref: "3-ataques-contra-contraseñas"
+- q: "¿Qué hace `ssh -L 8080:10.0.0.5:80 usuario@puente`?"
+  o: ["Lleva tu puerto 8080 local al 80 del equipo interno", "Abre el 8080 en Internet", "Copia ficheros", "Cambia la clave"]
+  e: "Es un túnel local. `-D` crea un proxy SOCKS."
+  ref: "4-pivotaje"
+- q: "¿Qué frena mejor el movimiento entre equipos?"
+  o: ["Segmentar la red", "Poner nombres raros", "Usar IP públicas", "Apagar los registros"]
+  e: "Un equipo comprometido no debería ver todos los demás."
+  ref: "4-pivotaje"
+- q: "¿Dónde miras primero si sospechas de persistencia en Linux?"
+  o: ["`cron`, servicios de systemd y `authorized_keys`", "La papelera", "El fondo de pantalla", "Las fuentes"]
+  e: "Son los sitios preferidos para volver a entrar."
+  ref: "5-persistencia-puertas-traseras"
+parejas:
+- ["Hash", "Resumen que no se puede invertir"]
+- ["Sal", "Valor aleatorio distinto para cada clave"]
+- ["Diccionario", "Lista de claves probables"]
+- ["Pivotar", "Saltar a otra red desde un equipo"]
+- ["Puerta trasera", "Acceso oculto para volver"]
+- ["Bastión", "Entrada única y vigilada"]
+caza:
+  titulo: "Almacén de contraseñas con tres errores"
+  lineas:
+  - ["CREATE TABLE usuario ("]
+  - ["  id     serial PRIMARY KEY,"]
+  - ["  correo text UNIQUE NOT NULL,"]
+  - ["  clave  varchar(32) NOT NULL,  -- MD5", "MD5 es muy rápido de romper. Se usa Argon2id o bcrypt."]
+  - ["  sal    text DEFAULT 'mitienda',  -- la misma para todos", "La sal tiene que ser aleatoria y distinta en cada cuenta."]
+  - ["  pista  text,  -- «mi clave es el nombre del perro»", "Una pista así regala la contraseña. Se quita."]
+  - ["  mfa    boolean DEFAULT true,"]
+  - ["  intentos_fallidos integer DEFAULT 0,"]
+  - ["  bloqueado_hasta   timestamptz"]
+  - [");"]
