@@ -101,6 +101,9 @@ Reglas del auditor al explotar:
 3. Demostrar el acceso con la **mínima evidencia** (usuario, nombre del equipo, un fichero de prueba) y no leer datos de negocio.
 4. Registrar cada acción con su hora en el **registro de actividad** del equipo auditor.
 
+> [!TIP]
+> **Apunta mientras trabajas:** hora, orden y resultado. A las dos horas no recordarás qué funcionó, y sin eso no hay informe.
+
 ## 4. Ingeniería social y phishing
 
 El RD incluye la ingeniería social en los contenidos. Es la vía de entrada más frecuente en los ataques reales: en el [balance de INCIBE](https://www.incibe.es/incibe/sala-de-prensa) el fraude y el phishing son, año tras año, el grupo más numeroso.
@@ -130,7 +133,8 @@ Tras un primer acceso con un usuario sin privilegios, el atacante busca converti
 
 Herramientas de enumeración local como **linPEAS** o **winPEAS** listan estas debilidades. Al defensor le sirven exactamente igual: se pueden pasar como auditoría interna periódica.
 
----
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud03-explotacion/ud03-juego/): quiz, parejas y caza de errores.
 
 ## Para saber más
 

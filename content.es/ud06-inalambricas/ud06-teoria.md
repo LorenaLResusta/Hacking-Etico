@@ -101,7 +101,11 @@ El entregable que da valor a todo el módulo. Un buen informe tiene:
 > [!TIP]
 > El resumen ejecutivo se escribe **el último** pero se lee **el primero**. Si quien decide el presupuesto no lo entiende, los hallazgos no se corregirán, por buenos que sean.
 
----
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud06-inalambricas/ud06-juego/): quiz, parejas y caza de errores.
+
+> [!TIP]
+> **Escribe el informe para dos personas.** Una página para quien decide el presupuesto y el detalle para quien lo va a arreglar.
 
 ## Para saber más
 

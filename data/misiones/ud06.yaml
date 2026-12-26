@@ -1,0 +1,49 @@
+quiz:
+- q: "¿Qué diferencia hay entre el modo gestionado y el modo monitor?"
+  o: ["El monitor escucha todo lo que hay en el canal", "El gestionado es ilegal", "El monitor es más rápido", "Ninguna"]
+  e: "El modo gestionado es el normal, conectado a un punto de acceso."
+  ref: "1-modos-de-la-tarjeta-de-red-inalámbrica"
+- q: "¿Qué cifrado Wi-Fi no debe usarse nunca?"
+  o: ["WEP", "WPA3", "WPA2 con AES", "WPA2-Enterprise"]
+  e: "Se rompe en minutos."
+  ref: "2-cifrados-wi-fi"
+- q: "Una red se llama igual que la de la cafetería, pero es del atacante. ¿Qué es?"
+  o: ["Un gemelo malvado", "Un repetidor", "Una red mallada", "Un portal seguro"]
+  e: "La defensa es desconfiar de redes abiertas y usar HTTPS o VPN."
+  ref: "3-ataques-y-defensas-wi-fi"
+- q: "¿Qué riesgo tiene WPS con PIN?"
+  o: ["El PIN se puede adivinar probando pocas combinaciones", "Gasta más luz", "Reduce el alcance", "Ninguno"]
+  e: "Se desactiva en el router."
+  ref: "3-ataques-y-defensas-wi-fi"
+- q: "Una tarjeta de acceso RFID antigua se copia en segundos. ¿Qué falta?"
+  o: ["Autenticación con criptografía en la tarjeta", "Una tarjeta más gruesa", "Otro color", "Más antenas"]
+  e: "Muchas tarjetas antiguas solo emiten un número fijo."
+  ref: "4-otros-sistemas-inalámbricos"
+- q: "¿Qué hace un equipo púrpura?"
+  o: ["Une a rojo y azul para aprender juntos", "Ataca más fuerte", "Vende herramientas", "Sustituye a los dos"]
+  e: "Cada ataque se revisa: ¿se detectó? ¿por qué no?"
+  ref: "5-equipo-rojo-y-equipo-azul"
+- q: "¿Qué lee primero la dirección en un informe?"
+  o: ["El resumen ejecutivo, sin tecnicismos", "Los registros completos", "El anexo de Nmap", "El código de los exploits"]
+  e: "Tiene que decir qué riesgo hay y qué se recomienda."
+  ref: "6-el-informe-de-auditoría"
+parejas:
+- ["WPA3", "Usa SAE contra ataques de diccionario"]
+- ["802.11w", "Protege las tramas de gestión"]
+- ["SSID", "Nombre de la red"]
+- ["BSSID", "MAC del punto de acceso"]
+- ["Hallazgo", "Fallo con evidencia, riesgo y solución"]
+- ["CVSS", "Gravedad del 0 al 10"]
+caza:
+  titulo: "Informe de auditoría con tres errores"
+  lineas:
+  - ["Resumen: la red de invitados llega a los servidores internos."]
+  - ["H1 · Red de invitados sin aislar"]
+  - ["Gravedad: crítica, porque me lo parece", "La gravedad se justifica, por ejemplo con CVSS y el impacto en el negocio."]
+  - ["Evidencia: desde invitados responde 10.0.0.10:445 (captura 3)"]
+  - ["Recomendación: VLAN separada y regla de denegación"]
+  - ["H2 · WPS activado en dos puntos de acceso"]
+  - ["Recomendación: mejorar la seguridad", "No dice qué hacer. Es «desactivar WPS en los puntos A y B»."]
+  - ["H3 · Clave Wi-Fi en un diccionario conocido"]
+  - ["Evidencia: la clave es Tienda2020 (visible en todo el informe)", "Los secretos se tapan: el informe lo leerá mucha gente."]
+  - ["Anexo: metodología, fechas y herramientas"]

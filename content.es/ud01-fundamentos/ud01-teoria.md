@@ -94,6 +94,9 @@ Ningún test de intrusión empieza sin un documento firmado por **quien tiene po
 | **Gris** | Algunas credenciales y la arquitectura | Equilibrio entre realismo y cobertura | — |
 | **Blanca** | Todo: código, configuración, diagramas | Máxima cobertura | Menos realista |
 
+> [!WARNING]
+> **Sin autorización por escrito, no se toca nada.** Ni «solo un escaneo», ni con buena intención. Practica en tu laboratorio o en máquinas creadas para ello.
+
 ## 5. Los elementos esenciales de la seguridad
 
 | Dimensión | Pregunta | Ataque que la rompe |
@@ -186,7 +189,8 @@ Detectar vulnerabilidades no es una foto: es vigilar de forma continua.
 | Gran empresa o sector crítico | SOC 24/7 propio o contratado, EDR, SIEM comercial, escaneo continuo, red team anual |
 | Administración pública | Lo que exige el ENS según su categoría, con las herramientas del CCN-CERT |
 
----
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud01-fundamentos/ud01-juego/): quiz, parejas y caza de errores.
 
 ## Para saber más
 

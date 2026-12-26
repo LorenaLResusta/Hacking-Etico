@@ -13,5 +13,6 @@ El Wi-Fi se deja para el final porque reúne todo lo anterior: reconocimiento, c
 |---|---|
 | [Teoría](/ud06-inalambricas/ud06-teoria/) | Modos de la tarjeta, WEP/WPA/WPA2/WPA3, el saludo de 4 vías, ataques y defensas, otros sistemas (Bluetooth, RFID/NFC, Zigbee), equipo rojo y azul, el informe (5 h) |
 | [Prácticas](/ud06-inalambricas/ud06-practicas/) | Modo monitor, cifrados, captura y auditoría del AP del aula, otros inalámbricos, rojo vs azul, informe final (11 h) |
+| [Juego](/ud06-inalambricas/ud06-juego/) | Quiz, parejas y caza de errores para ganar la medalla |
 
 **Duración:** 16 horas (5 h de teoría y 11 h de prácticas).

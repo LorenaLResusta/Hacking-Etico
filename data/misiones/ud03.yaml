@@ -1,0 +1,47 @@
+quiz:
+- q: "Capturas tráfico HTTP de un formulario. ¿Qué ves?"
+  o: ["Los datos en claro", "Solo números al azar", "Nada", "La clave privada"]
+  e: "Con HTTPS verías datos cifrados."
+  ref: "1-captura-y-análisis-de-tráfico"
+- q: "¿Qué consigue un envenenamiento ARP?"
+  o: ["Que el tráfico de la víctima pase por el atacante", "Que se borre el disco", "Una contraseña de administrador", "Que caiga Internet"]
+  e: "El atacante hace creer que su MAC es la de la puerta de enlace."
+  ref: "2-ataques-de-intermediario-mitm"
+- q: "¿Qué protección del conmutador frena ese ataque?"
+  o: ["Inspección ARP dinámica", "Un cable mejor", "Un SSID oculto", "Más ancho de banda"]
+  e: "Compara cada respuesta ARP con la tabla de DHCP snooping."
+  ref: "2-ataques-de-intermediario-mitm"
+- q: "¿Qué ventaja tiene una shell inversa para el atacante?"
+  o: ["La víctima inicia la conexión y pasa mejor por el cortafuegos", "Es más bonita", "No deja registros", "No necesita red"]
+  e: "Muchos cortafuegos filtran lo que entra y apenas lo que sale."
+  ref: "3-explotación"
+- q: "¿Qué se mide en una campaña de phishing autorizada?"
+  o: ["Cuánta gente avisa, no solo cuánta pica", "Los nombres para sancionar", "Las contraseñas reales", "Nada"]
+  e: "El objetivo es mejorar la respuesta de la organización."
+  ref: "4-ingeniería-social-y-phishing"
+- q: "`sudo -l` muestra que puedes ejecutar `vim` como root. ¿Por qué es un problema?"
+  o: ["Desde `vim` se puede abrir una shell de root", "Porque `vim` es lento", "No lo es", "Porque borra ficheros"]
+  e: "GTFOBins recoge programas que permiten salir a una shell."
+  ref: "5-escalada-de-privilegios"
+- q: "¿Qué hace el bit SUID en un programa de root?"
+  o: ["Se ejecuta con los permisos de root, lo lance quien lo lance", "Lo cifra", "Lo oculta", "Lo borra al salir"]
+  e: "Un programa con SUID innecesario es una vía de escalada."
+  ref: "5-escalada-de-privilegios"
+parejas:
+- ["Payload", "Código que se ejecuta tras el fallo"]
+- ["Exploit", "Aprovecha la vulnerabilidad"]
+- ["Pretexto", "Historia inventada para engañar"]
+- ["SUID", "Ejecutar como el propietario"]
+- ["MitM", "Alguien en medio de la comunicación"]
+- ["HSTS", "Obliga al navegador a usar HTTPS"]
+caza:
+  titulo: "Registro de una explotación en el laboratorio, con tres errores"
+  lineas:
+  - ["11:00 Aviso al contacto: empieza la fase de explotación"]
+  - ["11:05 Copia del estado de la máquina virtual"]
+  - ["11:10 Exploit descargado de un foro y lanzado sin leerlo", "Puede contener código malicioso. Se lee y se prueba antes en un equipo aislado."]
+  - ["11:12 Shell obtenida como www-data"]
+  - ["11:13 Evidencia: salida de id, hostname y la hora"]
+  - ["11:20 Descarga de la tabla completa de clientes como prueba", "Basta con una fila con los datos tapados o con el número de filas."]
+  - ["11:30 Escalada con un script de cron que todo el mundo puede escribir"]
+  - ["11:45 Fin. Se deja todo como está", "Hay que retirar shells y ficheros, y anotar lo que se ha cambiado."]

@@ -1,0 +1,47 @@
+quiz:
+- q: "¿Qué relación hay entre vulnerabilidad y exploit?"
+  o: ["La vulnerabilidad es el fallo y el exploit, la forma de aprovecharlo", "Son lo mismo", "El exploit es el parche", "La vulnerabilidad es el atacante"]
+  e: "Un fallo sin exploit conocido sigue siendo un fallo."
+  ref: "1-terminología-esencial"
+- q: "¿Qué diferencia hay entre una prueba de caja negra y una de caja blanca?"
+  o: ["En la blanca se conoce el sistema por dentro", "En la negra se trabaja de noche", "La blanca no necesita permiso", "La negra es ilegal"]
+  e: "La caja gris es un punto intermedio, por ejemplo con una cuenta de usuario."
+  ref: "4-alcance-y-condiciones-de-una-prueba"
+- q: "Durante la prueba ves un servidor vulnerable que no está en el alcance. ¿Qué haces?"
+  o: ["No tocarlo y avisar", "Probarlo rápido", "Añadirlo al informe con capturas de dentro", "Callarte"]
+  e: "El permiso solo cubre lo que está escrito."
+  ref: "4-alcance-y-condiciones-de-una-prueba"
+- q: "¿Qué artículo del Código Penal castiga entrar sin permiso en un sistema?"
+  o: ["El 197 bis", "El 404", "El 1", "El 31 bis"]
+  e: "Da igual que no rompas nada: basta con acceder sin autorización."
+  ref: "3-el-marco-legal"
+- q: "Un ataque cambia las notas de un expediente. ¿Qué propiedad rompe?"
+  o: ["Integridad", "Disponibilidad", "Confidencialidad", "Ninguna"]
+  e: "Los datos siguen ahí, pero ya no son fiables."
+  ref: "5-los-elementos-esenciales-de-la-seguridad"
+- q: "¿Qué fase va primero?"
+  o: ["Reconocimiento", "Explotación", "Persistencia", "Informe"]
+  e: "Cuanto mejor conoces el objetivo, menos ruido haces."
+  ref: "6-las-fases-de-un-ataque"
+- q: "¿Qué es una vulnerabilidad de día cero?"
+  o: ["Una para la que todavía no hay parche", "Una que dura un día", "Una corregida", "Una sin peligro"]
+  e: "Se protege con otras capas mientras llega la corrección."
+  ref: "7-tipos-de-vulnerabilidades"
+parejas:
+- ["CVE", "Una vulnerabilidad concreta"]
+- ["CWE", "Un tipo de debilidad"]
+- ["CVSS", "Puntuación de gravedad"]
+- ["KEV", "Lista de vulnerabilidades que ya se explotan"]
+- ["Equipo rojo", "Ataca con permiso"]
+- ["Equipo azul", "Defiende y detecta"]
+caza:
+  titulo: "Autorización de un pentest con tres errores"
+  lineas:
+  - ["Cliente: MiTienda SL · Firma: la gerencia"]
+  - ["Alcance: laboratorio 10.10.0.0/24 y la web de pruebas"]
+  - ["Fechas: cuando nos venga bien", "Hay que fijar fechas y horario. Fuera de ellos no hay permiso."]
+  - ["Prohibido: denegación de servicio"]
+  - ["Contacto de emergencia: teléfono disponible durante la prueba"]
+  - ["Si aparecen datos reales, los guardamos en nuestros portátiles", "Se recoge lo mínimo para demostrar el fallo, cifrado, y se destruye después."]
+  - ["También probaremos la web del proveedor de pagos, porque está conectada", "El cliente no puede autorizar sobre sistemas de otra empresa."]
+  - ["Entrega: informe cifrado con resumen para la dirección"]
