@@ -45,6 +45,8 @@ Una aplicación bien hecha **no guarda** la contraseña, sino su **hash**: un re
 > [!IMPORTANT]
 > Un SHA-256 «pelado» es malísimo para contraseñas: una GPU prueba miles de millones por segundo. [OWASP recomienda **Argon2id**](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html) (o bcrypt donde no haya Argon2), siempre con sal. El atacante solo puede auditar contraseñas si ha robado antes los hashes; el objetivo del auditor es demostrar lo fácil (o difícil) que sería.
 
+{{< ilustra id="hash-sal" alt="Ana y Luis usan la misma contraseña, sol123. A cada uno se le añade una sal distinta antes de calcular el hash, y en la base de datos quedan dos hashes diferentes." pie="La contraseña es la misma, pero quien robe la tabla no puede saberlo." >}}
+
 ## 3. Ataques contra contraseñas
 
 | Ataque | Cómo funciona | Contramedida |
@@ -57,6 +59,8 @@ Una aplicación bien hecha **no guarda** la contraseña, sino su **hash**: un re
 | **Password spraying** | Una contraseña común contra muchas cuentas | Bloqueo por cuenta e IP; detección |
 
 Contra un **formulario web** la velocidad la limita la red y el servidor (decenas por segundo), y hay bloqueos. Contra un **hash robado** la velocidad depende del algoritmo: miles de millones por segundo con MD5, pero muy pocas con Argon2. Esa diferencia es la mejor lección de la unidad.
+
+{{< ilustra id="ud04-contrasenas" alt="Combinaciones posibles. Ocho letras minúsculas: unos 200 mil millones. Ocho caracteres de todo tipo: casi 7 mil billones. Cuatro palabras al azar de una lista de 7776: 3 mil 600 billones. Seis palabras: un 2 seguido de 23 ceros." pie="Cada palabra de más multiplica por miles: alargar compensa más que complicar. La barra es una escala logarítmica." >}}
 
 ### Herramientas
 

@@ -119,6 +119,8 @@ El RD incluye la ingeniería social en los contenidos. Es la vía de entrada má
 
 En una auditoría, la ingeniería social **solo** se hace si la autorización la incluye expresamente, con plataformas de simulación (como GoPhish) y cuentas preparadas. En este curso el simulacro de phishing se trabaja en [Incidentes, práctica 1.4](https://lorenalresusta.github.io/Incidentes-Seguridad/ud01-prevencion/ud01-practicas/). Aquí se analiza el pretexto y cómo detectarlo: cabeceras del correo, SPF/DKIM/DMARC y verificación por otro canal.
 
+{{< ilustra id="ud06-phishing" alt="Correo falso con las señales marcadas: 1, remitente con un dominio raro; 2, prisa y amenaza; 3, enlace que no lleva a la web del banco; 4, falta el nombre del cliente." pie="Cuatro señales para sospechar antes de pulsar." >}}
+
 ## 5. Escalada de privilegios
 
 Tras un primer acceso con un usuario sin privilegios, el atacante busca convertirse en administrador. Las causas casi siempre son de **configuración**:
@@ -130,6 +132,8 @@ Tras un primer acceso con un usuario sin privilegios, el atacante busca converti
 | Tareas `cron` que ejecutan scripts escribibles | Tareas programadas con permisos débiles | Propietario root y permisos 755/644 |
 | Núcleo sin parchear | Parches pendientes | Gestión de parches |
 | Contraseñas en ficheros de configuración | Credenciales guardadas | Gestor de secretos |
+
+{{< ilustra id="ud03-escalada" alt="Escalera de privilegios. Un usuario normal aprovecha un fallo de configuración, por ejemplo un sudo demasiado permisivo, y llega a administrador." pie="Casi siempre el peldaño que sobra es un fallo de configuración." >}}
 
 Herramientas de enumeración local como **linPEAS** o **winPEAS** listan estas debilidades. Al defensor le sirven exactamente igual: se pueden pasar como auditoría interna periódica.
 

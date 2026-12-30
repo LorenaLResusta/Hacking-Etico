@@ -65,6 +65,8 @@ TCP abre conexiones con un saludo en tres pasos (SYN, SYN/ACK, ACK). Según cóm
 | `closed` | RST | El equipo existe pero no hay servicio |
 | `filtered` | Nada o ICMP de rechazo | Un cortafuegos se interpone |
 
+{{< ilustra id="ud02-puertos" alt="Qué responde un puerto. Abierto: al SYN contesta SYN/ACK. Cerrado: contesta RST. Filtrado: no contesta nada, porque un cortafuegos se queda el paquete." pie="La respuesta, o el silencio, dice en qué estado está." >}}
+
 | Tipo de escaneo | Opción | Notas |
 |---|---|---|
 | SYN («medio abierto») | `-sS` | Por defecto con privilegios; no completa la conexión |
