@@ -35,6 +35,8 @@ HTTP es **sin estado**: cada petición es independiente. Para «recordar» que h
 
 **La regla de oro:** todo lo que viene del cliente es manipulable. El servidor nunca debe confiar en ello sin validarlo.
 
+{{< ilustra id="ud01-http" alt="Una petición y su respuesta. La petición lleva el método y la ruta, GET /index.php, y la cabecera Host. La respuesta lleva el código 200 OK, la cabecera Content-Type y el cuerpo con el HTML." pie="La petición dice qué se quiere y a quién; la respuesta dice cómo ha ido y trae el contenido." >}}
+
 ## 2. Autenticación y sesiones
 
 | Mecanismo | Cómo funciona | Debilidades típicas |
@@ -106,6 +108,8 @@ Escribiendo `' OR '1'='1` la condición siempre es cierta. La corrección es usa
 **Cross-Site Scripting, XSS (A03).** La aplicación devuelve en la página texto del usuario sin escapar, y el navegador lo ejecuta como código. Permite robar cookies de sesión o actuar en nombre de la víctima. Corrección: **escapar la salida** según el contexto y una **Content-Security-Policy**.
 
 **Pérdida de control de acceso (A01).** Cambiar `?id=42` por `?id=43` y ver el pedido de otro cliente (referencia directa a objetos insegura, IDOR). Corrección: comprobar en el **servidor**, en cada petición, que el usuario tiene permiso sobre ese recurso.
+
+{{< ilustra id="ud06-pdo" alt="Si el texto del usuario se pega dentro de la consulta, puede cambiarla y devolver todas las filas. Con una consulta preparada, el texto viaja aparte y se trata siempre como un dato." pie="Con prepare y execute, lo que escribe el usuario nunca se convierte en parte de la orden." >}}
 
 ## 6. Pruebas manuales frente a herramientas
 

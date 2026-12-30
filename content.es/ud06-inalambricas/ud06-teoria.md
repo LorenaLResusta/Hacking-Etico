@@ -33,6 +33,8 @@ Las ondas no se detienen en la pared: cualquiera con una antena puede **escuchar
 
 El modo monitor (y la **inyección** de paquetes) necesita un adaptador con un **chipset compatible** y los drivers adecuados; no todas las tarjetas valen. En Linux se activa con `airmon-ng` o con `iw`.
 
+{{< ilustra id="ud06-monitor" alt="En modo gestionado, la tarjeta solo atiende lo que va para ella. En modo monitor, escucha todo lo que hay en el aire en ese canal, aunque no sea suyo." pie="En modo monitor la tarjeta no filtra: lo oye todo." >}}
+
 ## 2. Cifrados Wi-Fi
 
 | Cifrado | Año | Estado | Punto débil |
@@ -85,6 +87,8 @@ En el laboratorio se exploran con `bluetoothctl`/`hcitool` (Bluetooth) y, si hay
 | **Morado** | Coordina a los dos para que el azul aprenda de cada acción del rojo |
 
 Un ejercicio de rojo contra azul mide algo que un pentest normal no mide: la **capacidad de detección y respuesta**. El valor no está en «ganar», sino en lo que el azul aprende sobre sus puntos ciegos. Enlaza directamente con [Incidentes de ciberseguridad](https://lorenalresusta.github.io/Incidentes-Seguridad/).
+
+{{< ilustra id="ud06-rojo-azul" alt="El equipo rojo ataca, el azul defiende y el morado hace que se cuenten lo que han visto para que el azul mejore." pie="El morado no es un tercero en discordia: junta lo que sabe cada uno." >}}
 
 ## 6. El informe de auditoría
 

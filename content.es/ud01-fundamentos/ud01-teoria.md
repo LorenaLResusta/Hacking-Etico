@@ -38,6 +38,8 @@ El **hacking ético** es la evaluación de la seguridad de un sistema usando las
 | **Día cero (0-day)** | Vulnerabilidad sin parche publicado | El fallo de MOVEit Transfer en 2023 |
 | **Falso positivo** | La herramienta avisa de algo que no existe | Un escáner que deduce la versión por un banner falso |
 
+{{< ilustra id="ud01-terminos" alt="Una casa como ejemplo. El activo son las joyas, la amenaza es el ladrón, la vulnerabilidad es la ventana abierta y el exploit es entrar por la ventana. Cerrar la ventana es la corrección." pie="La misma idea en una casa: el parche es cerrar la ventana." >}}
+
 ## 2. Hacking, hacking ético, pentesting y hacktivismo
 
 | Actividad | Autorización | Objetivo | Resultado |
@@ -93,6 +95,8 @@ Ningún test de intrusión empieza sin un documento firmado por **quien tiene po
 | **Negra** | Solo el nombre o un rango | Simula un atacante externo real | Gasta tiempo en reconocimiento; deja zonas sin ver |
 | **Gris** | Algunas credenciales y la arquitectura | Equilibrio entre realismo y cobertura | — |
 | **Blanca** | Todo: código, configuración, diagramas | Máxima cobertura | Menos realista |
+
+{{< ilustra id="ud01-cajas" alt="Tres tipos de prueba según lo que sabe quien la hace. Caja negra: solo el nombre de la empresa. Gris: además, una cuenta de usuario. Blanca: además, planos y código." pie="Cuanto más clara la caja, más información se tiene al empezar." >}}
 
 > [!WARNING]
 > **Sin autorización por escrito, no se toca nada.** Ni «solo un escaneo», ni con buena intención. Practica en tu laboratorio o en máquinas creadas para ello.
@@ -168,6 +172,8 @@ Además, el catálogo **KEV** de CISA lista las vulnerabilidades que **se están
 - **Dark Web**: el contenido publicado en las darknets.
 
 A un equipo de seguridad le interesan porque ahí se publican **filtraciones** y se venden **accesos**: los servicios de *threat intelligence* las vigilan para avisar a sus clientes. En el aula solo se instala Tor Browser para entender su funcionamiento; **no se navega** por mercados ni foros.
+
+{{< ilustra id="ud01-iceberg" alt="Un iceberg. Lo que asoma es la ClearNet, lo que encuentran los buscadores. Bajo el agua está la Deep Web, lo que no se indexa: correo, intranet, banco. En el fondo, una parte pequeña es la Dark Web, que necesita programas como Tor." pie="Tu correo está en la Deep Web: no indexado no quiere decir oscuro." >}}
 
 ## 10. Herramientas de monitorización según la organización
 

@@ -58,6 +58,8 @@ Reconocer dónde está la frontera legal antes de tocar ninguna herramienta, y f
 
 {{< practica num="1.2" tipo="Proyecto" duracion="3 h" nivel="2" ra="RA1: c" entorno="Markdown · GitHub" entrega="autorizacion/carta.md" >}}
 
+{{< ilustra id="ud01-p-alcance" alt="Una autorización marca qué entra y qué no. Dentro: la web de pruebas y el servidor de laboratorio, de lunes a viernes. Fuera: el proveedor de pagos y los correos personales." pie="Lo que no está dentro del recuadro no se toca. El contenido es un ejemplo." >}}
+
 #### Objetivo
 
 Redactar la autorización y las reglas de enfrentamiento de la auditoría del proyecto, con alcance, exclusiones, ventana y contactos.
